@@ -1,0 +1,3 @@
+google.com X25519 [353 B wysłane, 3854 B odebrane]
+google.com P-256 [386 B wysłane, 3886 B odebrane]
+google.com X25519MLKEM768 [1529 B wysłane, 4942 B odebrane]

@@ -1,0 +1,22 @@
+{"host":"pl.wikipedia.org","curve":"X25519MLKEM768:X25519:P-256","ms":168,"proto":"TLSv1.3","group":"X25519","cipher":"TLS_AES_128_GCM_SHA256","leaf":"EC prime256v1","issuer":"Let's Encrypt","ca":"EC secp384r1"}
+{"host":"google.com","curve":"X25519MLKEM768:X25519:P-256","ms":82,"proto":"TLSv1.3","cipher":"TLS_AES_256_GCM_SHA384","leaf":"EC prime256v1","issuer":"Google Trust Services","ca":"EC prime256v1"}
+{"host":"youtube.com","curve":"X25519MLKEM768:X25519:P-256","ms":81,"proto":"TLSv1.3","cipher":"TLS_AES_256_GCM_SHA384","leaf":"EC prime256v1","issuer":"Google Trust Services","ca":"EC prime256v1"}
+{"host":"cloudflare.com","curve":"X25519MLKEM768:X25519:P-256","ms":50,"proto":"TLSv1.3","cipher":"TLS_AES_256_GCM_SHA384","leaf":"EC prime256v1","issuer":"Google Trust Services","ca":"EC prime256v1"}
+{"host":"github.com","curve":"X25519MLKEM768:X25519:P-256","ms":113,"proto":"TLSv1.3","group":"X25519","cipher":"TLS_AES_128_GCM_SHA256","leaf":"EC prime256v1","issuer":"Sectigo Limited","ca":"EC prime256v1"}
+{"host":"allegro.pl","curve":"X25519MLKEM768:X25519:P-256","ms":62,"proto":"TLSv1.3","cipher":"TLS_AES_256_GCM_SHA384","leaf":"RSA 2048","issuer":"DigiCert Inc","ca":"RSA 2048"}
+{"host":"onet.pl","curve":"X25519MLKEM768:X25519:P-256","ms":61,"proto":"TLSv1.3","cipher":"TLS_AES_128_GCM_SHA256","leaf":"EC prime256v1","issuer":"DigiCert Inc","ca":"RSA 2048"}
+{"host":"wp.pl","curve":"X25519MLKEM768:X25519:P-256","ms":21,"proto":"TLSv1.3","cipher":"TLS_AES_256_GCM_SHA384","leaf":"RSA 2048","issuer":"DigiCert Inc","ca":"RSA 2048"}
+{"host":"interia.pl","curve":"X25519MLKEM768:X25519:P-256","ms":55,"proto":"TLSv1.3","group":"X25519","cipher":"TLS_AES_256_GCM_SHA384","leaf":"EC prime256v1","issuer":"DigiCert Inc","ca":"RSA 2048"}
+{"host":"pkobp.pl","curve":"X25519MLKEM768:X25519:P-256","ms":85,"proto":"TLSv1.3","group":"prime256v1","cipher":"TLS_AES_256_GCM_SHA384","leaf":"RSA 3072","issuer":"Asseco Data Systems S.A.","ca":"RSA 4096"}
+{"host":"mbank.pl","curve":"X25519MLKEM768:X25519:P-256","ms":104,"proto":"TLSv1.3","group":"prime256v1","cipher":"TLS_AES_128_GCM_SHA256","leaf":"RSA 2048","issuer":"DigiCert Inc","ca":"RSA 2048"}
+{"host":"ing.pl","curve":"X25519MLKEM768:X25519:P-256","ms":49,"proto":"TLSv1.3","cipher":"TLS_AES_128_GCM_SHA256","leaf":"RSA 2048","issuer":"IdenTrust","ca":"RSA 2048"}
+{"host":"santander.pl","curve":"X25519MLKEM768:X25519:P-256","ms":138,"proto":"TLSv1.3","group":"X25519","cipher":"TLS_AES_256_GCM_SHA384","leaf":"RSA 2048","issuer":"Asseco Data Systems S.A.","ca":"RSA 4096"}
+{"host":"gov.pl","curve":"X25519MLKEM768:X25519:P-256","ms":41,"proto":"TLSv1.3","group":"prime256v1","cipher":"TLS_AES_128_GCM_SHA256","leaf":"RSA 2048","issuer":"Asseco Data Systems S.A.","ca":"RSA 4096"}
+{"host":"zus.pl","curve":"X25519MLKEM768:X25519:P-256","ms":44,"proto":"TLSv1.2","group":"prime256v1","cipher":"ECDHE-RSA-AES128-GCM-SHA256","leaf":"RSA 4096","issuer":"Asseco Data Systems S.A.","ca":"RSA 4096"}
+{"host":"x.com","curve":"X25519MLKEM768:X25519:P-256","ms":78,"proto":"TLSv1.3","cipher":"TLS_AES_256_GCM_SHA384","leaf":"RSA 2048","issuer":"Let's Encrypt","ca":"RSA 2048"}
+{"host":"facebook.com","curve":"X25519MLKEM768:X25519:P-256","ms":65,"proto":"TLSv1.3","cipher":"TLS_CHACHA20_POLY1305_SHA256","leaf":"EC prime256v1","issuer":"DigiCert Inc","ca":"RSA 2048"}
+{"host":"chatgpt.com","curve":"X25519MLKEM768:X25519:P-256","ms":56,"proto":"TLSv1.3","cipher":"TLS_AES_256_GCM_SHA384","leaf":"EC prime256v1","issuer":"Google Trust Services","ca":"EC prime256v1"}
+{"host":"claude.ai","curve":"X25519MLKEM768:X25519:P-256","ms":29,"proto":"TLSv1.3","cipher":"TLS_AES_256_GCM_SHA384","leaf":"EC prime256v1","issuer":"Let's Encrypt","ca":"EC secp384r1"}
+{"host":"amazon.com","curve":"X25519MLKEM768:X25519:P-256","ms":366,"proto":"TLSv1.3","group":"X25519","cipher":"TLS_AES_256_GCM_SHA384","leaf":"RSA 2048","issuer":"DigiCert Inc","ca":"RSA 2048"}
+{"host":"microsoft.com","curve":"X25519MLKEM768:X25519:P-256","ms":71,"proto":"TLSv1.3","cipher":"TLS_AES_256_GCM_SHA384","leaf":"RSA 2048","issuer":"Microsoft Corporation","ca":"RSA 4096"}
+{"host":"apple.com","curve":"X25519MLKEM768:X25519:P-256","ms":75,"proto":"TLSv1.3","cipher":"TLS_AES_256_GCM_SHA384","leaf":"EC prime256v1","issuer":"Apple Inc.","ca":"EC prime256v1"}
